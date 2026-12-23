@@ -20,7 +20,13 @@
     "docker:logs": "docker compose logs -f backend",
     "docker:rebuild": "docker compose up -d --build backend",
     "e2e": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro",
-    "e2e:smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke.yaml"
+    "e2e:smoke": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke.yaml",
+    "e2e:sc1": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-sc1.yaml",
+    "e2e:sc1:new": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-sc1-new-table.yaml",
+    "e2e:sc3:s23": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-sc3-standalone.yaml",
+    "e2e:sc4": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-sc4.yaml",
+    "e2e:sc4:s23": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-sc4-standalone.yaml",
+    "e2e:ui-baseline": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/maestro-test.ps1 .maestro/smoke-ui-baseline.yaml"
   },
   "devDependencies": {
     "@testing-library/react-native": "^13.3.3",

@@ -38,7 +38,7 @@ npm run e2e
 
 Windows helper: `scripts/maestro-test.ps1`.
 
-## Что не входит в public CI по умолчанию
+## Что не входит в стандартный локальный прогон по умолчанию
 
 - field-debug ZIP / bugreport с USB-устройств;
 - device-specific packs на личных телефонах;

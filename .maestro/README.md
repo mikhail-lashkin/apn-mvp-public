@@ -121,13 +121,13 @@ maestro test --include-tags p0 .maestro
 npm run e2e:ui-baseline
 ```
 
-Tag `ui-baseline` исключён из `npm run e2e` (см. `.maestro/config.yaml`). Отчёт: `docs/design/fg6-ui-baseline.md`.
+Tag `ui-baseline` исключён из `npm run e2e` (см. `.maestro/config.yaml`).
 
 ### Планируемые расширения (не в P0)
 
 - `offline-api-errors.yaml` — после Debug Network Mode
 - `debounced-autosave.yaml` — после debounce в QuickNote
-- CI nightly на эмуляторе
+- CI nightly на эмуляторе (не настроен в публичном репозитории)
 
 ### DoD для UI-PR
 
@@ -142,16 +142,9 @@ Tag `ui-baseline` исключён из `npm run e2e` (см. `.maestro/config.ya
 | Flow flaky | Логи: `%USERPROFILE%\.maestro\tests\` |
 | APK missing | Сборка см. `docs/testing.md` → Maestro UI E2E |
 
-## Cursor: `/maestro-e2e` и `@maestro-apk-e2e`
+## Playbook запуска E2E
 
-Slash-команда **`/maestro-e2e`** в Cursor просит агента **сразу прогнать** UI E2E на эмуляторе (реальные shell-команды, не unit-тесты).
-
-| Триггер | Где | Назначение |
-|---------|-----|------------|
-| `/maestro-e2e` | Cursor chat | Выполнить playbook ниже |
-| `@maestro-apk-e2e` | Cursor chat / rule | То же + детали в `.cursor/rules/maestro-apk-e2e.mdc` |
-
-Источники playbook: [`.cursor/commands/maestro-e2e.md`](../.cursor/commands/maestro-e2e.md), [`.cursor/rules/maestro-apk-e2e.mdc`](../.cursor/rules/maestro-apk-e2e.mdc), [`docs/testing.md`](../docs/testing.md).
+Порядок подготовки окружения и прогона UI E2E:
 
 ### Что делает агент (по порядку)
 

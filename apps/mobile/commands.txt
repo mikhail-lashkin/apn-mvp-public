@@ -2,7 +2,7 @@
 # Скопируй и вставь команды в PowerShell
 
 # Переход в папку проекта
-cd "D:\AI Poker Notes\apn-mvp\apps\mobile"
+cd apps\mobile
 
 # Проверка эмулятора
 adb devices
